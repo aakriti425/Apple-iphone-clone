@@ -126,7 +126,6 @@ li {
 
 .explore-lineup {
     font-weight: 300;
-    width: 600px;
     display: flex;
     justify-content: left;
 }
@@ -158,68 +157,43 @@ li {
     margin-bottom: 26px;
 }
 
-.orange-iphone17pro {
+.iphone-color {
     height: 12px;
     width: 12px;
     border-radius: 50%;
+    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
+}
+
+.orange {
     background-color: #f77314;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.black-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.black {
     background-color: #2b3145;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.white-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.white {
     background-color: #f7f7f7;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.blue-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.blue {
     background-color: #edf8ff;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.gold-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.gold {
     background-color: #fffcf2;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.pink-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.pink {
     background-color: #dac9e6;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.green-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.green {
     background-color: #a4b084;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
-.navyblue-iphone {
-    height: 12px;
-    width: 12px;
-    border-radius: 50%;
+.navyblue {
     background-color: #93A5EB;
-    box-shadow: inset 0px 1px 1px rgba(0, 0, 0, 0.5);
 }
 
 .big-iphone-name {
@@ -418,7 +392,8 @@ sup {
 
 .gf-footer-shop {
     padding-bottom: 19px;
-    margin-bottom: 16px;
+    margin: 0px 0px 16px 15px;
+    color: #0000008F;
 }
 
 .gf-footer-end {
@@ -454,11 +429,4 @@ sup {
 
 .locale-link {
     color: #0000008F;
-}
-
-.action-handle,
-.right,
-.link,
-.footer-legal-link{
-    transition:.3s ease;
 }
